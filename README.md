@@ -128,6 +128,3 @@ python toolcalling.py
 
 ---
 
-## 📄 License
-
-Add your preferred license here (e.g., MIT).
